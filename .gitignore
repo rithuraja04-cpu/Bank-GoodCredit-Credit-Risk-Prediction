@@ -1,0 +1,22 @@
+# Python files
+__pycache__/
+*.pyc
+
+# Jupyter Notebook
+.ipynb_checkpoints/
+
+# Environment files
+.env
+.env.*
+
+# Model files
+*.pkl
+*.joblib
+
+# Dataset files
+*.csv
+*.xlsx
+
+# System files
+.DS_Store
+Thumbs.db
